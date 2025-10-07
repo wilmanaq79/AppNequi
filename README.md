@@ -90,4 +90,5 @@ Este documento es solo con fines educativos y no está afiliado oficialmente con
 Creado por todo el equipo de POO  
 Para fines informativos o como guía para nuevos usuarios de Nequi.
 
-
+# UTILIZACIÓN DE LAS LLAVES
+- Para utilizar las llaves debes tener tu cuenta resgistada en el banco de tu preferencia.
