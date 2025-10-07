@@ -87,7 +87,7 @@ Este documento es solo con fines educativos y no está afiliado oficialmente con
 
 ## ✍️ Autor
 
-Creado por [Tu Nombre]  
+Creado por todo el equipo de POO  
 Para fines informativos o como guía para nuevos usuarios de Nequi.
 
 
